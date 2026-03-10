@@ -1,0 +1,13 @@
+{
+  "clientName": "DWA Client",
+  "version": "1.0.01",
+  "minecraftVersion": "1.21.11",
+  "downloadUrl": "https://github.com/MrDenTv/dawdoiawjdjadjjadwjo/releases/download/v1.0.01/rich-1.0.01.jar",
+  "fileName": "dwa-client-latest.jar",
+  "sha256": "2102dac53abcfa8fdd2226dfe2c37f90cb7eaa11b0a3df782f269a9f82d18f13",
+  "releaseNotes": "DWA Client 1.0.01 release.\n- Restored custom font\n- Fixed Aura text encoding\n- Updated DWA branding",
+  "cleanupPatterns": [
+    "dwa-client-*.jar",
+    "rich-*.jar"
+  ]
+}
